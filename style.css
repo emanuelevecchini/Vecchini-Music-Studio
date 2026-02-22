@@ -1,0 +1,165 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    transition: background 0.5s ease;
+}
+
+/* Varianti di Sfondo */
+.bg-default { background: linear-gradient(135deg, #2c3e50, #000000); color: white; }
+.bg-teoria { background: linear-gradient(135deg, #2980b9, #2c3e50); color: white; }
+.bg-pratica { background: linear-gradient(135deg, #27ae60, #145a32); color: white; }
+
+.container {
+    text-align: center;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 30px;
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.piano {
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+.key {
+    border: 1px solid #000;
+    cursor: pointer;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    padding-bottom: 10px;
+    transition: transform 0.1s;
+}
+
+.white {
+    width: 60px;
+    height: 200px;
+    background: white;
+    color: black;
+}
+
+.black {
+    width: 40px;
+    height: 120px;
+    background: #333;
+    color: white;
+    margin-left: -20px;
+    margin-right: -20px;
+    z-index: 1;
+}
+
+.key:active { transform: scale(0.95); background: #f1c40f; }
+
+.controls { margin-top: 20px; }
+
+button { 
+    padding: 10px 20px; 
+    cursor: pointer; 
+    border-radius: 5px; 
+    border: none; 
+    margin: 5px;
+    background-color: #3498db;
+    color: white;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #2980b9;
+}
+
+button:active {
+    transform: scale(0.98);
+}
+/* Aggiungi questo in fondo al file style.css */
+.v-logo-shimmer {
+    font-size: 3.5rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    text-align: center;
+    margin-bottom: 20px;
+    
+    /* Colore base oro metallico */
+    background: linear-gradient(
+        to right, 
+        #bf953f, 
+        #fcf6ba, 
+        #b38728, 
+        #fbf5b7, 
+        #aa771c
+    );
+    background-size: 200% auto;
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    
+    /* Animazione movimento luce e bagliore */
+    animation: shine 3s linear infinite, v-glow 2s ease-in-out infinite alternate;
+}
+
+@keyframes shine {
+    to { background-position: 200% center; }
+}
+
+@keyframes v-glow {
+    from {
+        filter: drop-shadow(0 0 5px rgba(255, 223, 0, 0.4));
+    }
+    to {
+        filter: drop-shadow(0 0 20px rgba(69, 64, 30, 0.8));
+    }
+}
+nav-bar {
+    margin-top: 30px;
+    border-top: 1px solid rgba(255,255,255,0.2);
+    padding-top: 20px;
+}
+
+.nav-bar button {
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+    padding: 10px 25px;
+    border: 1px solid #f1c40f;
+    border-radius: 50px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.nav-bar button:hover {
+    background: #f1c40f;
+    color: black;
+}
+
+.db-container {
+    text-align: left;
+    padding: 20px;
+}
+piano {
+    display: flex;
+    justify-content: center;
+    overflow-x: auto; /* Permette di scorrere se lo schermo è piccolo */
+    padding: 20px;
+    background: rgba(0,0,0,0.2);
+    border-radius: 10px;
+}
+
+.key.white {
+    width: 35px; /* Leggermente più stretti per farli stare tutti */
+    height: 150px;
+}
+
+.key.black {
+    width: 25px;
+    height: 90px;
+    margin-left: -12.5px;
+    margin-right: -12.5px;
+    z-index: 2;
+}

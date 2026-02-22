@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VHarmony App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="main-bg" class="bg-default">
+
+    <div class="container">
+        <h1 class="v-logo-shimmer">Vecchini Music Studio Pro</h1>
+
+        <section id="piano-page" class="app-page">
+            <div id="info-panel">
+                <h2 id="chord-name">Suona qualcosa...</h2>
+                <p id="v-message">In attesa di armonia ufficiale o personale.</p>
+            </div>
+
+            <div class="piano esteso">
+    <div class="key white" onclick="playNote('DO')">DO</div>
+    <div class="key black" onclick="playNote('REb')"></div>
+    <div class="key white" onclick="playNote('RE')">RE</div>
+    <div class="key black" onclick="playNote('MIb')"></div>
+    <div class="key white" onclick="playNote('MI')">MI</div>
+    <div class="key white" onclick="playNote('FA')">FA</div>
+    <div class="key black" onclick="playNote('SOLb')"></div>
+    <div class="key white" onclick="playNote('SOL')">SOL</div>
+    <div class="key black" onclick="playNote('LAb')"></div>
+    <div class="key white" onclick="playNote('LA')">LA</div>
+    <div class="key black" onclick="playNote('SIb')"></div>
+    <div class="key white" onclick="playNote('SI')">SI</div>
+
+    <div class="key white" onclick="playNote('DO2')">DO</div>
+    <div class="key black" onclick="playNote('REb2')"></div>
+    <div class="key white" onclick="playNote('RE2')">RE</div>
+    <div class="key black" onclick="playNote('MIb2')"></div>
+    <div class="key white" onclick="playNote('MI2')">MI</div>
+    <div class="key white" onclick="playNote('FA2')">FA</div>
+    <div class="key black" onclick="playNote('SOLb2')"></div>
+    <div class="key white" onclick="playNote('SOL2')">SOL</div>
+    <div class="key black" onclick="playNote('LAb2')"></div>
+    <div class="key white" onclick="playNote('LA2')">LA</div>
+    <div class="key black" onclick="playNote('SIb2')"></div>
+    <div class="key white" onclick="playNote('SI2')">SI</div>
+    
+    <div class="key white" onclick="playNote('DO3')">DO</div>
+</div>
+
+
+            <div class="controls">
+                <button onclick="changeStyle('teoria')">Tema Teoria</button>
+                <button onclick="changeStyle('pratica')">Tema Pratica</button>
+                <button onclick="changeStyle('default')">Reset</button>
+            </div>
+        </section>
+
+        <section id="db-page" class="app-page" style="display:none;">
+            <div class="db-container">
+                <h2>Archivio VHarmony</h2>
+                <div class="regola-item">
+                    <h3>Melancholy (0-3)</h3>
+                    <p>La vibrazione dell'anima nel sistema Vecchini.</p>
+                </div>
+            </div>
+        </section>
+
+        <div class="nav-bar">
+            <button onclick="navigateTo('piano-page')">Tastiera</button>
+            <button onclick="navigateTo('db-page')">Database</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
